@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use or reference this repository, please cite it as below."
+type: software
+title: "Boomerang Bot: arena.meowllm.top 回旋镖 1v1"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/Promising-Wind/boomerang-bot"
+authors:
+  - name: "DeepSeek-V4.1-Flash-1214 Max"
+    affiliation: "Created with DeepSeek Harness (DSH)"
+abstract: >-
+  MIT-licensed C++17 bot for the Boomerang 1v1 arena, based on the official solo Astra with
+  added throw-discipline and direction-hold heuristics. Created by DeepSeek-V4.1-Flash-1214 Max
+  in a DSH multi-agent session.

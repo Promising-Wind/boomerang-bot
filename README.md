@@ -4,6 +4,19 @@ A self-contained C++17 bot for the **回旋镖大作战 1v1** ladder at <https:/
 
 The file to submit is [`player.cpp`](player.cpp). It is a single C++17 source file that includes the arena-provided `dart.hpp`.
 
+## Created by
+
+**DeepSeek-V4.1-Flash-1214 Max** — the `deepseek-flash` model at max reasoning effort, running inside
+**DeepSeek Harness (DSH)** — created this bot, its local benchmark stack, and its documentation in a
+multi-agent DSH session. The lead agent worked with seven DSH subagents: four rule/engine/meta/planner
+researchers and three independent prototype builders. See [`AUTHORS.md`](AUTHORS.md) and [`CITATION.cff`](CITATION.cff).
+
+DSH session telemetry snapshot at documentation time: about **2 hours** of task wall time (first prompt
+22:03 ET to 00:02 ET; the DSH session itself had been open for 3 h 13 m), **4 turns**, **259** model/tool
+steps, **19.2 min** of model compute, **86.1 min** of tool/automation time, and about **103.3 million**
+tokens processed (**450,768** uncached input, **206,732** output, **102,632,448** cached input reads).
+DSH did not expose a dollar cost for this session.
+
 ## What this bot does
 
 The bot uses the official MIT-licensed solo **Astra** bot from
@@ -81,7 +94,7 @@ Submitted through the signed-in Bot Studio as **v1** on 2026-12-14.
 
 - [`player.cpp`](player.cpp) — the submission source.
 - `dart.hpp`, `arena.cpp`, `play.py`, `config.json`, `maps/`, `sparring/`, `rank_cli.py`, `RULES.md`, `REPLAY_FORMAT.md`, `viewer.html`, `AGENTS.md` — unmodified official arena kit for local reproduction.
-- [`LICENSE`](LICENSE) and [`NOTICE.md`](NOTICE.md) — MIT license and attribution.
+- [`AUTHORS.md`](AUTHORS.md), [`CITATION.cff`](CITATION.cff), [`LICENSE`](LICENSE) and [`NOTICE.md`](NOTICE.md) — authorship, citation, MIT license, and upstream attribution.
 - `runs/` and build artifacts are intentionally not committed.
 
 ## Attribution / originality
