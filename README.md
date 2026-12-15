@@ -66,6 +66,17 @@ online judge. The required C++17 GCC toolchain must be on `PATH`.
 Worst local step times are from the Windows test machine; the judge runs on a dedicated Linux CPU with
 the official 10 ms step limit. The bot keeps the original Astra CPU/wall-time safety fuse.
 
+## Submitted result
+
+Submitted through the signed-in Bot Studio as **v1** on 2026-12-14.
+
+- Bot: **Promising-Wind的回旋镖** · ID `b_a5516baed179` · version `v_495a4e2d3376`
+- State: **active**, not based on another entrant (`based_on` empty)
+- Final challenge run: **1,000 games**, 491 wins / 26 draws / 483 losses
+- Ladder: **rank 230 / 540**, rating **353.6** (SE 11.2)
+- Online timing: p99 **1.7 ms**, max **2.5 ms**
+- Profile: <https://arena.meowllm.top/rank/boomerang/bot.html#b_a5516baed179>
+
 ## Repository contents
 
 - [`player.cpp`](player.cpp) — the submission source.
